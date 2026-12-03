@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SABUI - Pokémon Card Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main-container">
+        <!-- คอลัมน์ซ้าย: โลโก้ และ ข้อมูลผู้สร้าง -->
+        <aside class="left-sidebar">
+            <div class="logo-circle">
+                <div class="logo-yellow"></div>
+                <div class="logo-red"></div>
+                <div class="logo-blue"></div>
+            </div>
+
+            <div class="creator-info">
+                <p><strong>ชื่อผู้สร้าง:</strong> <span>ใส่ชื่อผู้สร้าง 1 & 2</span></p>
+                <p><strong>ชื่อทีม:</strong> <span>SABUI Team</span></p>
+                <p><strong>เบอร์:</strong> <span>XXX-XXX-XXXX</span></p>
+            </div>
+
+            <!-- ตะกร้าสินค้าสรุปยอด (Bonus JS Interaction) -->
+            <div class="cart-box">
+                <h3>ตะกร้าสินค้า (<span id="cart-count">0</span>)</h3>
+                <ul id="cart-items"></ul>
+                <p class="total-price">รวมทั้งหมด: <span id="cart-total">0</span> บาท</p>
+                <button id="checkout-btn" class="btn-checkout">ชำระเงิน</button>
+            </div>
+        </aside>
+
+        <!-- คอลัมน์กลาง: ส่วนหัว SABUI และ พื้นที่แสดงรูปการ์ด -->
+        <main class="center-content">
+            <header class="shop-header">
+                <h1>SABUI</h1>
+                <p id="category-subtitle">เลือกดูการ์ดโปเกมอนทั้งหมด</p>
+            </header>
+
+            <section id="display-area" class="card-grid">
+                <!-- JavaScript จะนำรูปการ์ดและแพ็คการ์ดมาแสดงในกรอบนี้ -->
+            </section>
+        </main>
+
+        <!-- คอลัมน์ขวา: ส่วนเมนูหลัก (ปุ่มซื้อการ์ด / ปุ่มซื้อ Pack การ์ด) -->
+        <nav class="right-menu">
+            <button id="btn-single" class="menu-box active" onclick="filterProducts('single')">
+                <h2>ปุ่มซื้อการ์ด</h2>
+                <p>การ์ดใบเดี่ยวระดับแรร์</p>
+            </button>
+
+            <button id="btn-pack" class="menu-box" onclick="filterProducts('pack')">
+                <h2>ปุ่มซื้อ Pack การ์ด</h2>
+                <p>ซองสุ่มการ์ดยกบ็อกซ์</p>
+            </button>
+        </nav>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
