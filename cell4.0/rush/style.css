@@ -1,0 +1,253 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #222;
+    padding: 20px;
+}
+
+/* จัดโครงสร้าง 3 คอลัมน์ตามภาพร่าง */
+.main-container {
+    display: grid;
+    grid-template-columns: 260px 1fr 260px;
+    gap: 24px;
+    max-width: 1300px;
+    margin: 0 auto;
+    min-height: 90vh;
+}
+
+/* --- คอลัมน์ซ้าย: โลโก้และข้อมูลผู้สร้าง --- */
+.left-sidebar {
+    background: #ffffff;
+    border: 2px solid #222;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+/* วาดโลโก้ 3 สีตามภาพร่าง */
+.logo-circle {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    border: 3px solid #111;
+    position: relative;
+    overflow: hidden;
+    background: #ffde00; /* สีเหลือง */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.logo-red {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: #e3350d; /* สีแดง */
+    clip-path: polygon(35% 0, 100% 0, 100% 100%, 45% 100%, 25% 50%);
+}
+
+.logo-blue {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: #9ad9ea; /* สีฟ้า */
+    border-left: 3px solid #2b579a;
+    clip-path: polygon(55% 0, 100% 0, 100% 70%, 45% 100%, 40% 55%);
+}
+
+.creator-info {
+    width: 100%;
+    font-size: 0.95rem;
+    line-height: 1.8;
+    border-bottom: 2px dashed #ccc;
+    padding-bottom: 15px;
+}
+
+.creator-info span {
+    border-bottom: 1px solid #333;
+    padding: 0 4px;
+}
+
+/* กล่องตะกร้าสินค้า */
+.cart-box {
+    width: 100%;
+    background: #f9fafb;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 12px;
+}
+
+.cart-box h3 {
+    font-size: 1rem;
+    margin-bottom: 10px;
+    color: #e3350d;
+}
+
+#cart-items {
+    list-style: none;
+    max-height: 180px;
+    overflow-y: auto;
+    font-size: 0.85rem;
+    margin-bottom: 10px;
+}
+
+#cart-items li {
+    display: flex;
+    justify-content: space-between;
+    padding: 4px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.total-price {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.btn-checkout {
+    width: 100%;
+    padding: 8px;
+    background: #2b579a;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-checkout:hover {
+    background: #1e3f73;
+}
+
+/* --- คอลัมน์กลาง: หัวข้อ SABUI และกรอบรูป --- */
+.center-content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.shop-header {
+    text-align: center;
+    background: #ffffff;
+    border: 2px solid #222;
+    border-radius: 12px;
+    padding: 15px;
+}
+
+.shop-header h1 {
+    font-size: 3rem;
+    letter-spacing: 6px;
+    color: #111;
+}
+
+.card-grid {
+    flex: 1;
+    background: #ffffff;
+    border: 2px solid #222;
+    border-radius: 12px;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+    align-content: start;
+}
+
+.product-card {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 12px;
+    text-align: center;
+    background: #fff;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.12);
+}
+
+.product-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.product-card h4 {
+    font-size: 1rem;
+    margin-bottom: 6px;
+}
+
+.product-card .price {
+    color: #e3350d;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.btn-add {
+    background: #ffde00;
+    color: #111;
+    border: 2px solid #111;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-add:hover {
+    background: #f5c700;
+}
+
+/* --- คอลัมน์ขวา: เมนูหลัก 2 ปุ่มใหญ่ --- */
+.right-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.menu-box {
+    flex: 1;
+    background: #ffffff;
+    border: 3px solid #222;
+    border-radius: 12px;
+    padding: 20px;
+    cursor: pointer;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.2s ease;
+}
+
+.menu-box h2 {
+    font-size: 1.5rem;
+    margin-bottom: 8px;
+}
+
+.menu-box:hover {
+    background: #fff8cc;
+    transform: scale(1.02);
+}
+
+.menu-box.active {
+    background: #ffde00;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+}
+
+/* รองรับหน้าจอมือถือ / แท็บเล็ต */
+@media (max-width: 900px) {
+    .main-container {
+        grid-template-columns: 1fr;
+    }
+    .right-menu {
+        flex-direction: row;
+    }
+}
