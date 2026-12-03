@@ -1,0 +1,75 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f4f9;
+}
+
+.navbar {
+    background-color: #2c3e50;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+.menu > li {
+    position: relative;
+}
+
+.menu > li > a {
+    display: block;
+    padding: 16px 24px;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.2s ease;
+}
+
+.menu > li > a:hover {
+    background-color: #e67e22;
+}
+
+/* ส่วนของเมนูย่อยที่ซ่อนไว้ */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #ffffff;
+    min-width: 200px;
+    list-style: none;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+    border-radius: 0 0 6px 6px;
+    overflow: hidden;
+}
+
+.dropdown-content li a {
+    display: block;
+    padding: 12px 18px;
+    color: #333333;
+    text-decoration: none;
+    border-bottom: 1px solid #eeeeee;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.dropdown-content li:last-child a {
+    border-bottom: none;
+}
+
+.dropdown-content li a:hover {
+    background-color: #f8f9fa;
+    color: #e67e22;
+}
+
+/* แสดงเมนูย่อยเมื่อนำเมาส์ไปชี้ (ใช้ CSS :hover แทน JS) */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
