@@ -8,17 +8,21 @@
 body {
     background-color: #f4f6f9;
     color: #222;
-    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
 }
 
 /* จัดโครงสร้าง 3 คอลัมน์ตามภาพร่าง */
 .main-container {
+    flex: 1;
     display: grid;
     grid-template-columns: 260px 1fr 260px;
     gap: 24px;
+    width: 100%;
     max-width: 1300px;
     margin: 0 auto;
-    min-height: 90vh;
+    padding: 20px;
 }
 
 /* --- คอลัมน์ซ้าย: โลโก้และข้อมูลผู้สร้าง --- */
@@ -33,7 +37,6 @@ body {
     gap: 20px;
 }
 
-/* วาดโลโก้ 3 สีตามภาพร่าง */
 .logo-circle {
     width: 130px;
     height: 130px;
@@ -41,7 +44,7 @@ body {
     border: 3px solid #111;
     position: relative;
     overflow: hidden;
-    background: #ffde00; /* สีเหลือง */
+    background: #ffde00;
     box-shadow: 0 4px 10px rgba(0,0,0,0.15);
 }
 
@@ -49,7 +52,7 @@ body {
     position: absolute;
     width: 100%;
     height: 100%;
-    background: #e3350d; /* สีแดง */
+    background: #e3350d;
     clip-path: polygon(35% 0, 100% 0, 100% 100%, 45% 100%, 25% 50%);
 }
 
@@ -57,7 +60,7 @@ body {
     position: absolute;
     width: 100%;
     height: 100%;
-    background: #9ad9ea; /* สีฟ้า */
+    background: #9ad9ea;
     border-left: 3px solid #2b579a;
     clip-path: polygon(55% 0, 100% 0, 100% 70%, 45% 100%, 40% 55%);
 }
@@ -240,6 +243,18 @@ body {
 .menu-box.active {
     background: #ffde00;
     box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+}
+
+/* --- แถบ Footer ด้านล่างสุด --- */
+.site-footer {
+    width: 100%;
+    background-color: #141b29;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 16px 20px;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+    margin-top: auto;
 }
 
 /* รองรับหน้าจอมือถือ / แท็บเล็ต */
